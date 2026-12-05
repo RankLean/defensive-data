@@ -1,14 +1,14 @@
 # Manifest
 
-Generated 2026-12-04 10:51 UTC
+Generated 2026-12-05 03:05 UTC
 
 | file | KB | rows | cols | first | last |
 |---|---|---|---|---|---|
 | data/_pull_log.csv | 4 | 72 | 4 |  |  |
 | data/bond_credit_metrics.csv | 2 | 20 | 13 |  |  |
 | data/bond_etf_metadata.csv | 0 | 14 | 2 |  |  |
-| data/bond_etf_prices.csv | 1359 | 7030 | 15 | 1998-12-22 | 2026-12-03 |
-| data/bond_leadlag_raw.csv | 7077 | 139176 | 8 |  |  |
+| data/bond_etf_prices.csv | 1360 | 7031 | 15 | 1998-12-22 | 2026-12-04 |
+| data/bond_leadlag_raw.csv | 7079 | 139212 | 8 |  |  |
 | data/bond_leadlag_summary.csv | 6 | 144 | 8 |  |  |
 | data/cboe_putcall.csv | 487 | 9759 | 8 | 2006-11-01 | 2019-10-04 |
 | data/crash_dates.csv | 0 | 7 | 9 |  |  |
@@ -16,15 +16,15 @@ Generated 2026-12-04 10:51 UTC
 | data/edgar_facts_long.csv | 5902 | 48767 | 12 | 2006-12-30 | 2026-10-31 |
 | data/edgar_quarterly.csv | 218 | 1405 | 19 | 2006-12-30 | 2026-10-31 |
 | data/financials_annual.csv | 48 | 95 | 74 |  |  |
-| data/fred_macro.csv | 5586 | 122867 | 4 | 1980-01-01 | 2026-12-03 |
+| data/fred_macro.csv | 5586 | 122877 | 4 | 1980-01-01 | 2026-12-04 |
 | data/french_49ind_monthly.csv | 955 | 2244 | 50 | 1970-01-01 | 1970-01-01 |
 | data/french_ff3_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_ff5_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_momentum.csv | 0 | 0 | 2 |  |  |
 | data/fundamentals_snapshot.csv | 5 | 20 | 29 |  |  |
-| data/options_snapshot.csv | 33 | 220 | 12 | 2026-11-20 | 2026-12-04 |
-| data/prices_daily.csv | 6164 | 11831 | 41 | 1980-01-02 | 2026-12-04 |
-| data/sentiment_fred.csv | 465 | 16405 | 7 | 1952-11-01 | 2026-12-02 |
+| data/options_snapshot.csv | 37 | 240 | 12 | 2026-11-20 | 2026-12-05 |
+| data/prices_daily.csv | 6165 | 11831 | 41 | 1980-01-02 | 2026-12-04 |
+| data/sentiment_fred.csv | 465 | 16406 | 7 | 1952-11-01 | 2026-12-03 |
 | data/tech_exposure_manual_TEMPLATE.csv | 0 | 20 | 7 |  |  |
 | data/tech_exposure_text.csv | 10 | 60 | 10 |  |  |
 | data/vol_indices.csv | 789 | 9303 | 7 | 1990-01-02 | 2026-12-04 |
@@ -44,7 +44,7 @@ Generated 2026-12-04 10:51 UTC
 ## inbox (0)
 
 ## failures in data/_pull_log.csv (1)
-- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2026-12-04T10:51:37+00:00
+- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2026-12-05T03:05:34+00:00
 
 ## failures in papers/_papers_log.csv (2)
 - brady_report_1988 | fail 404 text/html

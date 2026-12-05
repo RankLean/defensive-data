@@ -1683,8 +1683,9 @@ date,value,series,label
 2026-06-01,158892.0,PAYEMS,Nonfarm payrolls
 2026-07-01,158882.0,PAYEMS,Nonfarm payrolls
 2026-08-01,159068.0,PAYEMS,Nonfarm payrolls
-2026-09-01,159128.0,PAYEMS,Nonfarm payrolls
-2026-10-01,159293.0,PAYEMS,Nonfarm payrolls
+2026-09-01,159071.0,PAYEMS,Nonfarm payrolls
+2026-10-01,159215.0,PAYEMS,Nonfarm payrolls
+2026-11-01,159209.0,PAYEMS,Nonfarm payrolls
 1980-01-01,6.3,UNRATE,Unemployment rate
 1980-02-01,6.3,UNRATE,Unemployment rate
 1980-03-01,6.3,UNRATE,Unemployment rate
@@ -2247,6 +2248,7 @@ date,value,series,label
 2026-08-01,4.1,UNRATE,Unemployment rate
 2026-09-01,4.2,UNRATE,Unemployment rate
 2026-10-01,4.1,UNRATE,Unemployment rate
+2026-11-01,4.0,UNRATE,Unemployment rate
 1980-01-01,7341.557,GDPC1,Real GDP (quarterly)
 1980-04-01,7190.289,GDPC1,Real GDP (quarterly)
 1980-07-01,7181.743,GDPC1,Real GDP (quarterly)
@@ -22382,6 +22384,7 @@ date,value,series,label
 2026-11-30,3.89,DFF,Fed funds rate (effective daily)
 2026-12-01,3.89,DFF,Fed funds rate (effective daily)
 2026-12-02,3.89,DFF,Fed funds rate (effective daily)
+2026-12-03,3.89,DFF,Fed funds rate (effective daily)
 1980-01-01,,DGS2,2-year Treasury yield
 1980-01-02,11.39,DGS2,2-year Treasury yield
 1980-01-03,11.45,DGS2,2-year Treasury yield
@@ -34624,6 +34627,7 @@ date,value,series,label
 2026-11-30,4.74,DGS2,2-year Treasury yield
 2026-12-01,4.84,DGS2,2-year Treasury yield
 2026-12-02,4.86,DGS2,2-year Treasury yield
+2026-12-03,4.86,DGS2,2-year Treasury yield
 1980-01-01,,DGS10,10-year Treasury yield
 1980-01-02,10.5,DGS10,10-year Treasury yield
 1980-01-03,10.6,DGS10,10-year Treasury yield
@@ -46866,6 +46870,7 @@ date,value,series,label
 2026-11-30,4.93,DGS10,10-year Treasury yield
 2026-12-01,5.06,DGS10,10-year Treasury yield
 2026-12-02,5.07,DGS10,10-year Treasury yield
+2026-12-03,5.08,DGS10,10-year Treasury yield
 1980-01-01,,DGS30,30-year Treasury yield
 1980-01-02,10.23,DGS30,30-year Treasury yield
 1980-01-03,10.31,DGS30,30-year Treasury yield
@@ -59108,6 +59113,7 @@ date,value,series,label
 2026-11-30,5.31,DGS30,30-year Treasury yield
 2026-12-01,5.41,DGS30,30-year Treasury yield
 2026-12-02,5.42,DGS30,30-year Treasury yield
+2026-12-03,5.42,DGS30,30-year Treasury yield
 1980-01-01,,T10Y2Y,10y-2y yield spread
 1980-01-02,-0.89,T10Y2Y,10y-2y yield spread
 1980-01-03,-0.85,T10Y2Y,10y-2y yield spread
@@ -71351,6 +71357,7 @@ date,value,series,label
 2026-12-01,0.22,T10Y2Y,10y-2y yield spread
 2026-12-02,0.21,T10Y2Y,10y-2y yield spread
 2026-12-03,0.22,T10Y2Y,10y-2y yield spread
+2026-12-04,0.22,T10Y2Y,10y-2y yield spread
 1980-01-01,-3.02,T10YFFM,10y-FFR spread
 1980-02-01,-1.72,T10YFFM,10y-FFR spread
 1980-03-01,-4.44,T10YFFM,10y-FFR spread
@@ -71914,7 +71921,6 @@ date,value,series,label
 2026-09-01,1.24,T10YFFM,10y-FFR spread
 2026-10-01,1.25,T10YFFM,10y-FFR spread
 2026-11-01,1.09,T10YFFM,10y-FFR spread
-2023-12-04,3.8,BAMLH0A0HYM2,HY OAS spread (all sectors)
 2023-12-05,3.8,BAMLH0A0HYM2,HY OAS spread (all sectors)
 2023-12-06,3.79,BAMLH0A0HYM2,HY OAS spread (all sectors)
 2023-12-07,3.77,BAMLH0A0HYM2,HY OAS spread (all sectors)
@@ -72708,6 +72714,7 @@ date,value,series,label
 2026-11-30,3.6,BAMLH0A0HYM2,HY OAS spread (all sectors)
 2026-12-01,3.51,BAMLH0A0HYM2,HY OAS spread (all sectors)
 2026-12-02,3.48,BAMLH0A0HYM2,HY OAS spread (all sectors)
+2026-12-03,3.48,BAMLH0A0HYM2,HY OAS spread (all sectors)
 1986-01-02,2.34,BAA10Y,BAA-10y credit spread
 1986-01-03,2.3,BAA10Y,BAA-10y credit spread
 1986-01-06,2.29,BAA10Y,BAA-10y credit spread
@@ -83383,7 +83390,7 @@ date,value,series,label
 2026-11-30,1.58,BAA10Y,BAA-10y credit spread
 2026-12-01,1.56,BAA10Y,BAA-10y credit spread
 2026-12-02,1.55,BAA10Y,BAA-10y credit spread
-2023-12-04,0.35,BAMLC0A1CAAA,IG AAA OAS
+2026-12-03,1.52,BAA10Y,BAA-10y credit spread
 2023-12-05,0.36,BAMLC0A1CAAA,IG AAA OAS
 2023-12-06,0.37,BAMLC0A1CAAA,IG AAA OAS
 2023-12-07,0.38,BAMLC0A1CAAA,IG AAA OAS
@@ -84177,7 +84184,7 @@ date,value,series,label
 2026-11-30,0.48,BAMLC0A1CAAA,IG AAA OAS
 2026-12-01,0.47,BAMLC0A1CAAA,IG AAA OAS
 2026-12-02,0.47,BAMLC0A1CAAA,IG AAA OAS
-2023-12-04,0.54,BAMLC0A2CAA,IG AA OAS
+2026-12-03,0.46,BAMLC0A1CAAA,IG AAA OAS
 2023-12-05,0.55,BAMLC0A2CAA,IG AA OAS
 2023-12-06,0.56,BAMLC0A2CAA,IG AA OAS
 2023-12-07,0.56,BAMLC0A2CAA,IG AA OAS
@@ -84971,7 +84978,7 @@ date,value,series,label
 2026-11-30,0.7,BAMLC0A2CAA,IG AA OAS
 2026-12-01,0.68,BAMLC0A2CAA,IG AA OAS
 2026-12-02,0.67,BAMLC0A2CAA,IG AA OAS
-2023-12-04,0.92,BAMLC0A3CA,IG A OAS
+2026-12-03,0.66,BAMLC0A2CAA,IG AA OAS
 2023-12-05,0.93,BAMLC0A3CA,IG A OAS
 2023-12-06,0.94,BAMLC0A3CA,IG A OAS
 2023-12-07,0.93,BAMLC0A3CA,IG A OAS
@@ -85765,7 +85772,7 @@ date,value,series,label
 2026-11-30,0.8,BAMLC0A3CA,IG A OAS
 2026-12-01,0.79,BAMLC0A3CA,IG A OAS
 2026-12-02,0.78,BAMLC0A3CA,IG A OAS
-2023-12-04,1.38,BAMLC0A4CBBB,IG BBB OAS
+2026-12-03,0.77,BAMLC0A3CA,IG A OAS
 2023-12-05,1.39,BAMLC0A4CBBB,IG BBB OAS
 2023-12-06,1.4,BAMLC0A4CBBB,IG BBB OAS
 2023-12-07,1.39,BAMLC0A4CBBB,IG BBB OAS
@@ -86559,7 +86566,7 @@ date,value,series,label
 2026-11-30,1.21,BAMLC0A4CBBB,IG BBB OAS
 2026-12-01,1.2,BAMLC0A4CBBB,IG BBB OAS
 2026-12-02,1.18,BAMLC0A4CBBB,IG BBB OAS
-2023-12-04,2.34,BAMLH0A1HYBB,HY BB OAS
+2026-12-03,1.17,BAMLC0A4CBBB,IG BBB OAS
 2023-12-05,2.34,BAMLH0A1HYBB,HY BB OAS
 2023-12-06,2.34,BAMLH0A1HYBB,HY BB OAS
 2023-12-07,2.32,BAMLH0A1HYBB,HY BB OAS
@@ -87353,7 +87360,7 @@ date,value,series,label
 2026-11-30,2.13,BAMLH0A1HYBB,HY BB OAS
 2026-12-01,2.06,BAMLH0A1HYBB,HY BB OAS
 2026-12-02,2.04,BAMLH0A1HYBB,HY BB OAS
-2023-12-04,3.91,BAMLH0A2HYB,HY B OAS
+2026-12-03,2.04,BAMLH0A1HYBB,HY BB OAS
 2023-12-05,3.92,BAMLH0A2HYB,HY B OAS
 2023-12-06,3.92,BAMLH0A2HYB,HY B OAS
 2023-12-07,3.89,BAMLH0A2HYB,HY B OAS
@@ -88147,7 +88154,7 @@ date,value,series,label
 2026-11-30,3.95,BAMLH0A2HYB,HY B OAS
 2026-12-01,3.86,BAMLH0A2HYB,HY B OAS
 2026-12-02,3.81,BAMLH0A2HYB,HY B OAS
-2023-12-04,9.73,BAMLH0A3HYC,HY CCC OAS
+2026-12-03,3.81,BAMLH0A2HYB,HY B OAS
 2023-12-05,9.65,BAMLH0A3HYC,HY CCC OAS
 2023-12-06,9.61,BAMLH0A3HYC,HY CCC OAS
 2023-12-07,9.6,BAMLH0A3HYC,HY CCC OAS
@@ -88941,7 +88948,7 @@ date,value,series,label
 2026-11-30,13.71,BAMLH0A3HYC,HY CCC OAS
 2026-12-01,13.53,BAMLH0A3HYC,HY CCC OAS
 2026-12-02,13.46,BAMLH0A3HYC,HY CCC OAS
-2023-12-04,1.03,BAMLC2A0C35Y,IG 3-5yr OAS
+2026-12-03,13.5,BAMLH0A3HYC,HY CCC OAS
 2023-12-05,1.03,BAMLC2A0C35Y,IG 3-5yr OAS
 2023-12-06,1.02,BAMLC2A0C35Y,IG 3-5yr OAS
 2023-12-07,1.02,BAMLC2A0C35Y,IG 3-5yr OAS
@@ -89735,7 +89742,7 @@ date,value,series,label
 2026-11-30,0.86,BAMLC2A0C35Y,IG 3-5yr OAS
 2026-12-01,0.85,BAMLC2A0C35Y,IG 3-5yr OAS
 2026-12-02,0.83,BAMLC2A0C35Y,IG 3-5yr OAS
-2023-12-04,5.69,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
+2026-12-03,0.82,BAMLC2A0C35Y,IG 3-5yr OAS
 2023-12-05,5.7,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
 2023-12-06,5.67,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
 2023-12-07,5.67,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
@@ -90529,6 +90536,7 @@ date,value,series,label
 2026-11-30,4.15,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
 2026-12-01,4.09,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
 2026-12-02,4.07,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
+2026-12-03,4.09,BAMLEMHBHYCRPIOAS,EM HY corporate OAS
 1980-01-04,1.819,NFCI,Chicago Fed NFCI
 1980-01-11,1.773,NFCI,Chicago Fed NFCI
 1980-01-18,1.763,NFCI,Chicago Fed NFCI
@@ -104327,6 +104335,7 @@ date,value,series,label
 2026-11-30,21.96,VIXCLS,VIX (daily close)
 2026-12-01,19.26,VIXCLS,VIX (daily close)
 2026-12-02,18.38,VIXCLS,VIX (daily close)
+2026-12-03,18.46,VIXCLS,VIX (daily close)
 1980-01-01,1482.7,M2SL,M2 money supply
 1980-02-01,1494.4,M2SL,M2 money supply
 1980-03-01,1499.7,M2SL,M2 money supply
@@ -121297,33 +121306,34 @@ date,value,series,label
 2026-11-03,553.9,USEPUINDXD,Economic policy uncertainty
 2026-11-04,684.67,USEPUINDXD,Economic policy uncertainty
 2026-11-05,358.8,USEPUINDXD,Economic policy uncertainty
-2026-11-06,781.5,USEPUINDXD,Economic policy uncertainty
-2026-11-07,670.72,USEPUINDXD,Economic policy uncertainty
+2026-11-06,781.48,USEPUINDXD,Economic policy uncertainty
+2026-11-07,670.7,USEPUINDXD,Economic policy uncertainty
 2026-11-08,714.52,USEPUINDXD,Economic policy uncertainty
 2026-11-09,319.11,USEPUINDXD,Economic policy uncertainty
-2026-11-10,781.06,USEPUINDXD,Economic policy uncertainty
+2026-11-10,781.04,USEPUINDXD,Economic policy uncertainty
 2026-11-11,419.38,USEPUINDXD,Economic policy uncertainty
-2026-11-12,396.7,USEPUINDXD,Economic policy uncertainty
-2026-11-13,503.82,USEPUINDXD,Economic policy uncertainty
-2026-11-14,496.85,USEPUINDXD,Economic policy uncertainty
+2026-11-12,396.67,USEPUINDXD,Economic policy uncertainty
+2026-11-13,503.81,USEPUINDXD,Economic policy uncertainty
+2026-11-14,496.83,USEPUINDXD,Economic policy uncertainty
 2026-11-15,975.86,USEPUINDXD,Economic policy uncertainty
-2026-11-16,363.03,USEPUINDXD,Economic policy uncertainty
-2026-11-17,673.72,USEPUINDXD,Economic policy uncertainty
-2026-11-18,570.41,USEPUINDXD,Economic policy uncertainty
-2026-11-19,565.9,USEPUINDXD,Economic policy uncertainty
-2026-11-20,443.42,USEPUINDXD,Economic policy uncertainty
-2026-11-21,253.97,USEPUINDXD,Economic policy uncertainty
-2026-11-22,567.7,USEPUINDXD,Economic policy uncertainty
-2026-11-23,331.17,USEPUINDXD,Economic policy uncertainty
-2026-11-24,336.02,USEPUINDXD,Economic policy uncertainty
-2026-11-25,447.56,USEPUINDXD,Economic policy uncertainty
-2026-11-26,461.02,USEPUINDXD,Economic policy uncertainty
-2026-11-27,262.01,USEPUINDXD,Economic policy uncertainty
-2026-11-28,177.06,USEPUINDXD,Economic policy uncertainty
-2026-11-29,686.49,USEPUINDXD,Economic policy uncertainty
-2026-11-30,221.83,USEPUINDXD,Economic policy uncertainty
-2026-12-01,750.56,USEPUINDXD,Economic policy uncertainty
-2026-12-02,520.84,USEPUINDXD,Economic policy uncertainty
+2026-11-16,363.01,USEPUINDXD,Economic policy uncertainty
+2026-11-17,673.65,USEPUINDXD,Economic policy uncertainty
+2026-11-18,569.96,USEPUINDXD,Economic policy uncertainty
+2026-11-19,565.26,USEPUINDXD,Economic policy uncertainty
+2026-11-20,443.39,USEPUINDXD,Economic policy uncertainty
+2026-11-21,253.96,USEPUINDXD,Economic policy uncertainty
+2026-11-22,567.69,USEPUINDXD,Economic policy uncertainty
+2026-11-23,331.14,USEPUINDXD,Economic policy uncertainty
+2026-11-24,335.98,USEPUINDXD,Economic policy uncertainty
+2026-11-25,447.47,USEPUINDXD,Economic policy uncertainty
+2026-11-26,460.37,USEPUINDXD,Economic policy uncertainty
+2026-11-27,262.05,USEPUINDXD,Economic policy uncertainty
+2026-11-28,176.96,USEPUINDXD,Economic policy uncertainty
+2026-11-29,685.74,USEPUINDXD,Economic policy uncertainty
+2026-11-30,221.13,USEPUINDXD,Economic policy uncertainty
+2026-12-01,737.24,USEPUINDXD,Economic policy uncertainty
+2026-12-02,417.99,USEPUINDXD,Economic policy uncertainty
+2026-12-03,162.43,USEPUINDXD,Economic policy uncertainty
 1980-01-01,5218.8,DSPIC96,Disposable personal income real
 1980-02-01,5191.3,DSPIC96,Disposable personal income real
 1980-03-01,5159.0,DSPIC96,Disposable personal income real
