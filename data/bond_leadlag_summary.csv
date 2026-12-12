@@ -96,50 +96,50 @@ HY_OAS,Utilities,XLU,1m,1.8,1.76,4.01,178
 HY_OAS,Utilities,XLU,3m,3.17,4.33,5.57,147
 HY_OAS,Utilities,XLU,6m,6.28,8.37,10.14,147
 IG_OAS,Broad Market,SPY,12m,19.17,17.14,7.85,109
-IG_OAS,Broad Market,SPY,1m,0.94,0.88,5.43,185
+IG_OAS,Broad Market,SPY,1m,0.9,0.87,5.45,186
 IG_OAS,Broad Market,SPY,3m,7.75,7.17,6.58,156
 IG_OAS,Broad Market,SPY,6m,14.76,13.18,6.3,146
 IG_OAS,Communication,XLC,12m,17.05,20.91,13.67,109
-IG_OAS,Communication,XLC,1m,0.83,1.12,5.58,185
+IG_OAS,Communication,XLC,1m,0.83,1.14,5.57,186
 IG_OAS,Communication,XLC,3m,4.66,3.67,7.13,156
 IG_OAS,Communication,XLC,6m,11.7,12.16,11.15,146
 IG_OAS,Consumer Disc,XLY,12m,14.45,13.72,10.51,109
-IG_OAS,Consumer Disc,XLY,1m,2.37,2.93,6.25,185
+IG_OAS,Consumer Disc,XLY,1m,2.33,2.82,6.25,186
 IG_OAS,Consumer Disc,XLY,3m,6.67,5.84,8.12,156
 IG_OAS,Consumer Disc,XLY,6m,12.79,9.9,12.17,146
 IG_OAS,Consumer Staples,XLP,12m,9.52,7.2,6.09,109
-IG_OAS,Consumer Staples,XLP,1m,1.05,1.44,4.02,185
+IG_OAS,Consumer Staples,XLP,1m,1.03,1.44,4.02,186
 IG_OAS,Consumer Staples,XLP,3m,3.57,2.36,5.45,156
 IG_OAS,Consumer Staples,XLP,6m,2.2,1.46,4.29,146
 IG_OAS,Energy,XLE,12m,29.41,36.21,21.6,109
-IG_OAS,Energy,XLE,1m,-0.18,0.37,6.68,185
+IG_OAS,Energy,XLE,1m,-0.22,0.36,6.68,186
 IG_OAS,Energy,XLE,3m,4.31,4.12,10.52,156
 IG_OAS,Energy,XLE,6m,10.25,7.57,12.37,146
 IG_OAS,Financials,XLF,12m,12.55,10.51,9.33,109
-IG_OAS,Financials,XLF,1m,2.22,3.39,4.9,185
+IG_OAS,Financials,XLF,1m,2.16,3.26,4.94,186
 IG_OAS,Financials,XLF,3m,5.82,5.06,6.05,156
 IG_OAS,Financials,XLF,6m,11.07,11.61,7.29,146
 IG_OAS,Health Care,XLV,12m,7.11,6.28,12.23,109
-IG_OAS,Health Care,XLV,1m,0.01,0.23,4.82,185
+IG_OAS,Health Care,XLV,1m,-0.01,0.2,4.82,186
 IG_OAS,Health Care,XLV,3m,0.46,0.33,6.56,156
 IG_OAS,Health Care,XLV,6m,2.31,0.36,7.57,146
 IG_OAS,Industrials,XLI,12m,23.54,23.99,10.18,109
-IG_OAS,Industrials,XLI,1m,1.28,1.36,5.65,185
+IG_OAS,Industrials,XLI,1m,1.25,1.32,5.65,186
 IG_OAS,Industrials,XLI,3m,8.95,9.41,8.36,156
 IG_OAS,Industrials,XLI,6m,12.08,13.04,6.96,146
 IG_OAS,Materials,XLB,12m,15.95,17.66,10.6,109
-IG_OAS,Materials,XLB,1m,1.08,2.57,5.2,185
+IG_OAS,Materials,XLB,1m,1.04,2.56,5.21,186
 IG_OAS,Materials,XLB,3m,6.34,4.89,8.15,156
 IG_OAS,Materials,XLB,6m,6.5,4.87,7.49,146
 IG_OAS,Real Estate,XLRE,12m,7.6,7.79,5.01,109
-IG_OAS,Real Estate,XLRE,1m,1.37,0.78,4.85,185
+IG_OAS,Real Estate,XLRE,1m,1.35,0.71,4.85,186
 IG_OAS,Real Estate,XLRE,3m,4.38,3.5,5.92,156
 IG_OAS,Real Estate,XLRE,6m,4.95,4.65,3.58,146
 IG_OAS,Technology,XLK,12m,29.0,28.19,15.31,109
-IG_OAS,Technology,XLK,1m,0.85,-0.69,9.49,185
+IG_OAS,Technology,XLK,1m,0.79,-0.84,9.5,186
 IG_OAS,Technology,XLK,3m,14.93,13.18,16.22,156
 IG_OAS,Technology,XLK,6m,27.08,29.95,14.94,146
 IG_OAS,Utilities,XLU,12m,15.64,20.35,10.38,109
-IG_OAS,Utilities,XLU,1m,1.05,1.05,3.78,185
+IG_OAS,Utilities,XLU,1m,1.02,1.03,3.79,186
 IG_OAS,Utilities,XLU,3m,3.22,4.23,6.67,156
 IG_OAS,Utilities,XLU,6m,5.16,8.09,9.7,146
