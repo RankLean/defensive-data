@@ -1,33 +1,33 @@
 # Manifest
 
-Generated 2026-12-17 01:58 UTC
+Generated 2026-12-18 01:01 UTC
 
 | file | KB | rows | cols | first | last |
 |---|---|---|---|---|---|
 | data/_pull_log.csv | 4 | 72 | 4 |  |  |
 | data/bond_credit_metrics.csv | 2 | 20 | 13 |  |  |
 | data/bond_etf_metadata.csv | 0 | 14 | 2 |  |  |
-| data/bond_etf_prices.csv | 1362 | 7039 | 15 | 1998-12-22 | 2026-12-16 |
-| data/bond_leadlag_raw.csv | 7077 | 139164 | 8 |  |  |
+| data/bond_etf_prices.csv | 1363 | 7040 | 15 | 1998-12-22 | 2026-12-17 |
+| data/bond_leadlag_raw.csv | 7078 | 139188 | 8 |  |  |
 | data/bond_leadlag_summary.csv | 6 | 144 | 8 |  |  |
 | data/cboe_putcall.csv | 487 | 9759 | 8 | 2006-11-01 | 2019-10-04 |
 | data/crash_dates.csv | 0 | 7 | 9 |  |  |
 | data/earnings_estimates.csv | 4 | 80 | 10 |  |  |
 | data/edgar_facts_long.csv | 5906 | 48795 | 12 | 2006-12-30 | 2026-11-22 |
 | data/edgar_quarterly.csv | 218 | 1406 | 19 | 2006-12-30 | 2026-11-22 |
-| data/financials_annual.csv | 46 | 95 | 72 |  |  |
-| data/fred_macro.csv | 5590 | 122948 | 4 | 1980-01-01 | 2026-12-16 |
+| data/financials_annual.csv | 50 | 95 | 78 |  |  |
+| data/fred_macro.csv | 5591 | 122967 | 4 | 1980-01-01 | 2026-12-17 |
 | data/french_49ind_monthly.csv | 956 | 2248 | 50 | 1970-01-01 | 1970-01-01 |
 | data/french_ff3_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_ff5_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_momentum.csv | 0 | 0 | 2 |  |  |
 | data/fundamentals_snapshot.csv | 5 | 20 | 29 |  |  |
-| data/options_snapshot.csv | 61 | 400 | 12 | 2026-11-20 | 2026-12-17 |
-| data/prices_daily.csv | 6170 | 11839 | 41 | 1980-01-02 | 2026-12-16 |
-| data/sentiment_fred.csv | 466 | 16418 | 7 | 1952-11-01 | 2026-12-15 |
+| data/options_snapshot.csv | 64 | 420 | 12 | 2026-11-20 | 2026-12-18 |
+| data/prices_daily.csv | 6171 | 11840 | 41 | 1980-01-02 | 2026-12-17 |
+| data/sentiment_fred.csv | 466 | 16419 | 7 | 1952-11-01 | 2026-12-16 |
 | data/tech_exposure_manual_TEMPLATE.csv | 0 | 20 | 7 |  |  |
 | data/tech_exposure_text.csv | 10 | 60 | 10 |  |  |
-| data/vol_indices.csv | 790 | 9311 | 7 | 1990-01-02 | 2026-12-16 |
+| data/vol_indices.csv | 790 | 9312 | 7 | 1990-01-02 | 2026-12-17 |
 
 ## papers (10)
 - ang_chen_xing_2005_w11824.pdf (346 KB)
@@ -44,7 +44,7 @@ Generated 2026-12-17 01:58 UTC
 ## inbox (0)
 
 ## failures in data/_pull_log.csv (1)
-- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2026-12-17T01:58:11+00:00
+- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2026-12-18T01:01:14+00:00
 
 ## failures in papers/_papers_log.csv (2)
 - brady_report_1988 | fail 404 text/html
