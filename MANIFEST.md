@@ -1,6 +1,6 @@
 # Manifest
 
-Generated 2027-01-01 02:09 UTC
+Generated 2027-01-02 02:13 UTC
 
 | file | KB | rows | cols | first | last |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Generated 2027-01-01 02:09 UTC
 | data/bond_credit_metrics.csv | 2 | 20 | 13 |  |  |
 | data/bond_etf_metadata.csv | 0 | 14 | 2 |  |  |
 | data/bond_etf_prices.csv | 1365 | 7049 | 15 | 1998-12-22 | 2026-12-31 |
-| data/bond_leadlag_raw.csv | 7068 | 138984 | 8 |  |  |
+| data/bond_leadlag_raw.csv | 7069 | 139008 | 8 |  |  |
 | data/bond_leadlag_summary.csv | 6 | 144 | 8 |  |  |
 | data/cboe_putcall.csv | 487 | 9759 | 8 | 2006-11-01 | 2019-10-04 |
 | data/crash_dates.csv | 0 | 7 | 9 |  |  |
@@ -16,15 +16,15 @@ Generated 2027-01-01 02:09 UTC
 | data/edgar_facts_long.csv | 5906 | 48795 | 12 | 2006-12-30 | 2026-11-22 |
 | data/edgar_quarterly.csv | 218 | 1406 | 19 | 2006-12-30 | 2026-11-22 |
 | data/financials_annual.csv | 49 | 82 | 77 |  |  |
-| data/fred_macro.csv | 5594 | 123034 | 4 | 1980-01-01 | 2026-12-31 |
+| data/fred_macro.csv | 5594 | 123036 | 4 | 1980-01-01 | 2026-12-31 |
 | data/french_49ind_monthly.csv | 956 | 2248 | 50 | 1970-01-01 | 1970-01-01 |
 | data/french_ff3_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_ff5_monthly.csv | 0 | 0 | 2 |  |  |
 | data/french_momentum.csv | 0 | 0 | 2 |  |  |
 | data/fundamentals_snapshot.csv | 5 | 20 | 29 |  |  |
-| data/options_snapshot.csv | 97 | 620 | 12 | 2026-11-20 | 2027-01-01 |
-| data/prices_daily.csv | 6176 | 11849 | 41 | 1980-01-02 | 2026-12-31 |
-| data/sentiment_fred.csv | 466 | 16433 | 7 | 1952-11-01 | 2026-12-30 |
+| data/options_snapshot.csv | 100 | 640 | 12 | 2026-11-20 | 2027-01-02 |
+| data/prices_daily.csv | 6178 | 11849 | 41 | 1980-01-02 | 2026-12-31 |
+| data/sentiment_fred.csv | 466 | 16434 | 7 | 1952-11-01 | 2026-12-31 |
 | data/tech_exposure_manual_TEMPLATE.csv | 0 | 20 | 7 |  |  |
 | data/tech_exposure_text.csv | 10 | 60 | 10 |  |  |
 | data/vol_indices.csv | 791 | 9321 | 7 | 1990-01-02 | 2026-12-31 |
@@ -44,7 +44,7 @@ Generated 2027-01-01 02:09 UTC
 ## inbox (0)
 
 ## failures in data/_pull_log.csv (1)
-- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2027-01-01T02:09:02+00:00
+- aaii | fail | blocked or HTML; download sentiment.xls manually while logged in | 2027-01-02T02:13:40+00:00
 
 ## failures in papers/_papers_log.csv (2)
 - brady_report_1988 | fail 404 text/html
